@@ -1,0 +1,9 @@
+mehedi|Complaint|not bad but not good either 
+mehedi|Complaint|BAD SMELL
+mehedi|Complaint|who knows 
+mehedi|Complaint|overflowing with passenger
+mehedi|Complaint|good
+mehedi|Suggestion|give free water 
+mehedi|Suggestion|Be good with passenger .
+mehedi|Suggestion|Don't allow any animal or pets .
+mehedi|Suggestion|give update of the place . where it reaches !

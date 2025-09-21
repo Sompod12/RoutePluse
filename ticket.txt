@@ -1,0 +1,11 @@
+========== Transport Ticket ==========
+Ticket ID      : 19635
+Username       : sompod
+Trip ID        : 115
+Booking ID     : 009
+Seat           : C2
+Fare           : 105.00
+Payment Method : Nagad
+Transaction ID : yugon
+Date           : 2025-08-14
+======================================
